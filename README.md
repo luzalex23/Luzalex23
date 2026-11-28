@@ -29,7 +29,7 @@ Os cards somam commits de todos os repositórios em que eu contribuo, inclusive 
 </p>
 
 <p align="center">
-  <img alt="Gráfico de contribuições" src="https://github-readme-activity-graph.vercel.app/graph?username=luzalex23&bg_color=0d1117&color=93c5fd&line=2563eb&point=38bdf8&area=true&hide_border=true&custom_title=Contribui%C3%A7%C3%B5es%20no%20%C3%BAltimo%20ano" />
+  <img alt="Gráfico de contribuições" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=luzalex23&bg_color=0d1117&color=93c5fd&line=2563eb&point=38bdf8&area=true&hide_border=true&custom_title=Contribui%C3%A7%C3%B5es%20no%20%C3%BAltimo%20ano" />
 </p>
 
 <p align="center">
